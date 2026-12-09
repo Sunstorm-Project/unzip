@@ -1,7 +1,7 @@
 PKG_CODE="SSTunzip"
 VERSION="6.0"
 URL="https://downloads.sourceforge.net/infozip/unzip60.tar.gz"
-SHA256=""
+SHA256="036d96991646d0449ed0aa952e4fbe21b476ce994abc276e49d30e686708bd37"
 
 build_unzip() {
     banner "Building: unzip ${VERSION}"
